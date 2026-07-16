@@ -1,0 +1,374 @@
+{
+  "v": 0,
+  "components": {
+    "example-button": {
+      "id": "example-button",
+      "name": "Button",
+      "path": "./src/stories/Button.stories.ts",
+      "jsDocTags": {},
+      "description": "Primary UI component for user interaction",
+      "reactDocgen": {
+        "description": "Primary UI component for user interaction",
+        "methods": [],
+        "displayName": "Button",
+        "definedInFile": "/Users/radibarq/Developer/ziina/systemdesign-demo/src/stories/Button.tsx",
+        "actualName": "Button",
+        "exportName": "Button",
+        "props": {
+          "primary": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "Is this the principal call to action on the page?",
+            "defaultValue": {
+              "value": "false",
+              "computed": false
+            }
+          },
+          "backgroundColor": {
+            "required": false,
+            "tsType": {
+              "name": "string"
+            },
+            "description": "What background color to use"
+          },
+          "size": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "'small' | 'medium' | 'large'",
+              "elements": [
+                {
+                  "name": "literal",
+                  "value": "'small'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'medium'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'large'"
+                }
+              ]
+            },
+            "description": "How large should the button be?",
+            "defaultValue": {
+              "value": "'medium'",
+              "computed": false
+            }
+          },
+          "label": {
+            "required": true,
+            "tsType": {
+              "name": "string"
+            },
+            "description": "Button contents"
+          },
+          "onClick": {
+            "required": false,
+            "tsType": {
+              "name": "signature",
+              "type": "function",
+              "raw": "() => void",
+              "signature": {
+                "arguments": [],
+                "return": {
+                  "name": "void"
+                }
+              }
+            },
+            "description": "Optional click handler"
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "example-button--primary",
+          "name": "Primary",
+          "snippet": "const Primary = () => <Button onClick={fn()} primary label=\"Button\" />;"
+        },
+        {
+          "id": "example-button--secondary",
+          "name": "Secondary",
+          "snippet": "const Secondary = () => <Button onClick={fn()} label=\"Button\" />;"
+        },
+        {
+          "id": "example-button--large",
+          "name": "Large",
+          "snippet": "const Large = () => <Button onClick={fn()} size=\"large\" label=\"Button\" />;"
+        },
+        {
+          "id": "example-button--small",
+          "name": "Small",
+          "snippet": "const Small = () => <Button onClick={fn()} size=\"small\" label=\"Button\" />;"
+        }
+      ],
+      "import": "import { Button } from \"systemdesign-demo\";"
+    },
+    "example-header": {
+      "id": "example-header",
+      "name": "Header",
+      "path": "./src/stories/Header.stories.ts",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Header",
+        "definedInFile": "/Users/radibarq/Developer/ziina/systemdesign-demo/src/stories/Header.tsx",
+        "actualName": "Header",
+        "exportName": "Header",
+        "props": {
+          "user": {
+            "required": false,
+            "tsType": {
+              "name": "signature",
+              "type": "object",
+              "raw": "{\n  name: string;\n}",
+              "signature": {
+                "properties": [
+                  {
+                    "key": "name",
+                    "value": {
+                      "name": "string",
+                      "required": true
+                    }
+                  }
+                ]
+              }
+            },
+            "description": ""
+          },
+          "onLogin": {
+            "required": false,
+            "tsType": {
+              "name": "signature",
+              "type": "function",
+              "raw": "() => void",
+              "signature": {
+                "arguments": [],
+                "return": {
+                  "name": "void"
+                }
+              }
+            },
+            "description": ""
+          },
+          "onLogout": {
+            "required": false,
+            "tsType": {
+              "name": "signature",
+              "type": "function",
+              "raw": "() => void",
+              "signature": {
+                "arguments": [],
+                "return": {
+                  "name": "void"
+                }
+              }
+            },
+            "description": ""
+          },
+          "onCreateAccount": {
+            "required": false,
+            "tsType": {
+              "name": "signature",
+              "type": "function",
+              "raw": "() => void",
+              "signature": {
+                "arguments": [],
+                "return": {
+                  "name": "void"
+                }
+              }
+            },
+            "description": ""
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "example-header--logged-in",
+          "name": "Logged In",
+          "snippet": "const LoggedIn = () => <Header\n    onLogin={fn()}\n    onLogout={fn()}\n    onCreateAccount={fn()}\n    user={{\n      name: 'Jane Doe',\n    }} />;"
+        },
+        {
+          "id": "example-header--logged-out",
+          "name": "Logged Out",
+          "snippet": "const LoggedOut = () => <Header onLogin={fn()} onLogout={fn()} onCreateAccount={fn()} />;"
+        }
+      ],
+      "import": "import { Header } from \"systemdesign-demo\";"
+    },
+    "example-page": {
+      "id": "example-page",
+      "name": "Page",
+      "path": "./src/stories/Page.stories.ts",
+      "jsDocTags": {},
+      "reactDocgen": {
+        "description": "",
+        "methods": [],
+        "displayName": "Page",
+        "definedInFile": "/Users/radibarq/Developer/ziina/systemdesign-demo/src/stories/Page.tsx",
+        "actualName": "Page",
+        "exportName": "Page"
+      },
+      "stories": [
+        {
+          "id": "example-page--logged-out",
+          "name": "Logged Out",
+          "snippet": "const LoggedOut = () => <Page />;"
+        },
+        {
+          "id": "example-page--logged-in",
+          "name": "Logged In",
+          "snippet": "const LoggedIn = () => <Page />;"
+        }
+      ],
+      "import": "import { Page } from \"systemdesign-demo\";"
+    },
+    "components-primarybutton": {
+      "id": "components-primarybutton",
+      "name": "PrimaryButton",
+      "path": "./src/stories/PrimaryButton.stories.tsx",
+      "jsDocTags": {},
+      "description": "Primary Button — the main call to action.\n\nMirrors the Figma component `Button` (Type=primary):\npill shape, 16px label, 8px gap, 16/10px padding, 56/44px heights.",
+      "reactDocgen": {
+        "description": "Primary Button — the main call to action.\n\nMirrors the Figma component `Button` (Type=primary):\npill shape, 16px label, 8px gap, 16/10px padding, 56/44px heights.",
+        "methods": [],
+        "displayName": "PrimaryButton",
+        "definedInFile": "/Users/radibarq/Developer/ziina/systemdesign-demo/src/stories/PrimaryButton.tsx",
+        "actualName": "PrimaryButton",
+        "exportName": "PrimaryButton",
+        "props": {
+          "label": {
+            "required": true,
+            "tsType": {
+              "name": "string"
+            },
+            "description": "Button label"
+          },
+          "size": {
+            "required": false,
+            "tsType": {
+              "name": "union",
+              "raw": "'large' | 'medium'",
+              "elements": [
+                {
+                  "name": "literal",
+                  "value": "'large'"
+                },
+                {
+                  "name": "literal",
+                  "value": "'medium'"
+                }
+              ]
+            },
+            "description": "Size variant — large: 56px, medium: 44px (Figma: Size)",
+            "defaultValue": {
+              "value": "'large'",
+              "computed": false
+            }
+          },
+          "disabled": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "Disabled state (Figma: State=disabled)",
+            "defaultValue": {
+              "value": "false",
+              "computed": false
+            }
+          },
+          "loading": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "Loading state — shows spinner, hides label (Figma: State=loading)",
+            "defaultValue": {
+              "value": "false",
+              "computed": false
+            }
+          },
+          "icon": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "Leading icon (Figma: Icon=true)",
+            "defaultValue": {
+              "value": "false",
+              "computed": false
+            }
+          },
+          "fullWidth": {
+            "required": false,
+            "tsType": {
+              "name": "boolean"
+            },
+            "description": "Stretch to fill the container width",
+            "defaultValue": {
+              "value": "false",
+              "computed": false
+            }
+          },
+          "onClick": {
+            "required": false,
+            "tsType": {
+              "name": "signature",
+              "type": "function",
+              "raw": "() => void",
+              "signature": {
+                "arguments": [],
+                "return": {
+                  "name": "void"
+                }
+              }
+            },
+            "description": "Click handler"
+          }
+        }
+      },
+      "stories": [
+        {
+          "id": "components-primarybutton--large",
+          "name": "Large",
+          "snippet": "const Large = () => <PrimaryButton onClick={fn()} label=\"Action\" size=\"large\" />;",
+          "description": "Type=primary, State=default, Size=large"
+        },
+        {
+          "id": "components-primarybutton--with-icon",
+          "name": "With Icon",
+          "snippet": "const WithIcon = () => <PrimaryButton onClick={fn()} label=\"Action\" size=\"large\" icon />;",
+          "description": "Type=primary, State=default, Size=large, Icon=true"
+        },
+        {
+          "id": "components-primarybutton--medium",
+          "name": "Medium",
+          "snippet": "const Medium = () => <PrimaryButton onClick={fn()} label=\"Action\" size=\"medium\" />;",
+          "description": "Type=primary, State=default, Size=medium"
+        },
+        {
+          "id": "components-primarybutton--disabled",
+          "name": "Disabled",
+          "snippet": "const Disabled = () => <PrimaryButton onClick={fn()} label=\"Action\" size=\"large\" disabled />;",
+          "description": "Type=primary, State=disabled"
+        },
+        {
+          "id": "components-primarybutton--loading",
+          "name": "Loading",
+          "snippet": "const Loading = () => <PrimaryButton onClick={fn()} label=\"Action\" size=\"large\" loading />;",
+          "description": "Type=primary, State=loading"
+        }
+      ],
+      "import": "import { PrimaryButton } from \"systemdesign-demo\";"
+    }
+  },
+  "meta": {
+    "docgen": "react-docgen",
+    "durationMs": 1120
+  }
+}
